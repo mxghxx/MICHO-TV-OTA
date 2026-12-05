@@ -1,11 +1,11 @@
 {
- "packageName": "com.micho.tv",
- "channel": "stable",
- "available": true,
- "versionCode": 4,
- "versionName": "0.3 AURORA",
- "size": 12508420,
- "sha256": "32dd47654603b5480c7cbe9cdebc252626a903c7186cbb5071e8b353871f0772",
- "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v0.3-b4/MICHO-TV-0.3-AURORA-B4.apk",
- "notes": "• إصلاح قص النصوص والأزرار والشريط الجانبي على كل الشاشات\n• تنقل أفضل بالريموت\n• أيقونات التطبيقات وشعار MICHO TV الجديد\n• 5 ثيمات مختلفة كلياً: أورورا، نوار سينما، أرينا، كثبان، زِن\n• ساعات رقمية وعقارب وفاخرة مع 12/24/تلقائي\n• خلفيات واقعية جديدة تتغير إضاءتها حسب الوقت ومعاينة مباشرة\n• حفظ كل التفضيلات لكل ملف\n• تحسين الشاشة الرئيسية الافتراضية والتحقق بعد إعادة التشغيل"
+    "packageName":  "com.micho.tv",
+    "channel":  "stable",
+    "available":  true,
+    "versionCode":  5,
+    "versionName":  "1.0-dev",
+    "size":  12803388,
+    "sha256":  "15cc21bf18b57b6c5174e88137bd8856b46ee3102364210e0ba67c20fa98306c",
+    "apkUrl":  "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v1.0-b5/MICHO-TV-1.0-GENESIS-B5-SIGNED.apk",
+    "notes":  "GENESIS Build 5 - owner-authorized preview (1.0-dev). Includes the integrated local improvements to TOUCH, CREATOR, DROP, LIVE, MOMENTS, STADIUM, FRAME and profile/navigation handling. Production certificate and APK metadata verified. Physical TV/phone pairing and installed upgrade acceptance have not been performed; some external publisher content and features remain pending. No automatic installation."
 }
