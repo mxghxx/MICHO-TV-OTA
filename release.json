@@ -2,10 +2,10 @@
     "packageName":  "com.micho.tv",
     "channel":  "stable",
     "available":  true,
-    "versionCode":  5,
-    "versionName":  "1.0-dev",
-    "size":  12803388,
-    "sha256":  "15cc21bf18b57b6c5174e88137bd8856b46ee3102364210e0ba67c20fa98306c",
-    "apkUrl":  "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v1.0-b5/MICHO-TV-1.0-GENESIS-B5-SIGNED.apk",
-    "notes":  "GENESIS Build 5 - owner-authorized preview (1.0-dev). Includes the integrated local improvements to TOUCH, CREATOR, DROP, LIVE, MOMENTS, STADIUM, FRAME and profile/navigation handling. Production certificate and APK metadata verified. Physical TV/phone pairing and installed upgrade acceptance have not been performed; some external publisher content and features remain pending. No automatic installation."
+    "versionCode":  6,
+    "versionName":  "1.1 REBIRTH",
+    "size":  12819772,
+    "sha256":  "e2118381e732ff472702f238e102d7cd74952babaadc97fa3b0ffcaf9ed45578",
+    "apkUrl":  "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v1.1-b6/MICHO-TV-1.1-REBIRTH-B6-SIGNED.apk",
+    "notes":  "MICHO TV 1.1 REBIRTH - Build 6. عوالم ميشو الستة في الرئيسية (والشكل السابق متاح من الإعدادات)، مواعيد رمضان والعيدين المتوقّعة حسب أم القرى مع اعتماد التاريخ الرسمي، إصلاح آمن لحزم جديدنا، ونصوص بالحجازي. يحفظ إعداداتك. لا تثبيت تلقائي."
 }
