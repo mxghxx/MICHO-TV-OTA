@@ -2,10 +2,10 @@
     "packageName":  "com.micho.tv",
     "channel":  "stable",
     "available":  true,
-    "versionCode":  6,
-    "versionName":  "1.1 REBIRTH",
-    "size":  12819772,
-    "sha256":  "e2118381e732ff472702f238e102d7cd74952babaadc97fa3b0ffcaf9ed45578",
-    "apkUrl":  "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v1.1-b6/MICHO-TV-1.1-REBIRTH-B6-SIGNED.apk",
-    "notes":  "MICHO TV 1.1 REBIRTH - Build 6. عوالم ميشو الستة في الرئيسية (والشكل السابق متاح من الإعدادات)، مواعيد رمضان والعيدين المتوقّعة حسب أم القرى مع اعتماد التاريخ الرسمي، إصلاح آمن لحزم جديدنا، ونصوص بالحجازي. يحفظ إعداداتك. لا تثبيت تلقائي."
+    "versionCode":  7,
+    "versionName":  "1.2 REBIRTH",
+    "size":  12868924,
+    "sha256":  "64fe5503d7e1fc2665d6876a01059f793add7693987300db84a5eb61b7d53dfb",
+    "apkUrl":  "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v1.2-b7/MICHO-TV-1.2-REBIRTH-B7-SIGNED.apk",
+    "notes":  "MICHO TV 1.2 REBIRTH - Build 7. تصميم جديد كلياً لعوالم ميشو الستة والرئيسية والاستوديو والإعدادات، ربط لمسة بدون ملف شهادة، شعارات الفرق تبقى بعد تبديل الحساب، ونصوص بالحجازي أكثر. يحفظ إعداداتك. لا تثبيت تلقائي."
 }
