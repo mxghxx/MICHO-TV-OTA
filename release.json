@@ -1,11 +1,11 @@
 {
-    "packageName":  "com.micho.tv",
-    "channel":  "stable",
-    "available":  true,
-    "versionCode":  7,
-    "versionName":  "1.2 REBIRTH",
-    "size":  12868924,
-    "sha256":  "64fe5503d7e1fc2665d6876a01059f793add7693987300db84a5eb61b7d53dfb",
-    "apkUrl":  "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v1.2-b7/MICHO-TV-1.2-REBIRTH-B7-SIGNED.apk",
-    "notes":  "MICHO TV 1.2 REBIRTH - Build 7. تصميم جديد كلياً لعوالم ميشو الستة والرئيسية والاستوديو والإعدادات، ربط لمسة بدون ملف شهادة، شعارات الفرق تبقى بعد تبديل الحساب، ونصوص بالحجازي أكثر. يحفظ إعداداتك. لا تثبيت تلقائي."
+    "packageName": "com.micho.tv",
+    "channel": "stable",
+    "available": true,
+    "versionCode": 8,
+    "versionName": "1.3 REBIRTH",
+    "size": 13663490,
+    "sha256": "aa3ab2da79b042d80270e9a266b87d84c4d8cc747b3095ac981b75cf7f920244",
+    "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v1.3-b8/MICHO-TV-1.3-REBIRTH-B8-SIGNED.apk",
+    "notes": "MICHO TV 1.3 REBIRTH - Build 8. شعارات الفرق ترجع تطلع على كل الأجهزة (ومدمجة بدون نت)، زر المداخل HDMI في التطبيقات، ممشى: أرقام الريموت تنقلك بين الصفحات، دلّني: زر البحث يفتح التطبيقات، رجّعها: تراجع عن آخر التغييرات. يحفظ إعداداتك. لا تثبيت تلقائي."
 }
