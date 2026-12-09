@@ -2,10 +2,10 @@
     "packageName": "com.micho.tv",
     "channel": "stable",
     "available": true,
-    "versionCode": 8,
-    "versionName": "1.3 REBIRTH",
-    "size": 13663490,
-    "sha256": "aa3ab2da79b042d80270e9a266b87d84c4d8cc747b3095ac981b75cf7f920244",
-    "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v1.3-b8/MICHO-TV-1.3-REBIRTH-B8-SIGNED.apk",
-    "notes": "MICHO TV 1.3 REBIRTH - Build 8. شعارات الفرق ترجع تطلع على كل الأجهزة (ومدمجة بدون نت)، زر المداخل HDMI في التطبيقات، ممشى: أرقام الريموت تنقلك بين الصفحات، دلّني: زر البحث يفتح التطبيقات، رجّعها: تراجع عن آخر التغييرات. يحفظ إعداداتك. لا تثبيت تلقائي."
+    "versionCode": 9,
+    "versionName": "1.4 REBIRTH",
+    "size": 13909250,
+    "sha256": "25b4b2b3d559fac6e60d2bf0c1ed096019bd855e82937c0750b098cbd0ed795c",
+    "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v1.4-b9/MICHO-TV-1.4-REBIRTH-B9-SIGNED.apk",
+    "notes": "MICHO TV 1.4 REBIRTH - Build 9. حيّاكم: وضع الضيوف مع باركود الواي فاي، عينك: واجهة كبيرة وواضحة لكبار السن، قرّبها: زر ٩ يكبّر الخط دقيقة، تنبيه الأذان مع خفض الصوت. يحفظ إعداداتك. لا تثبيت تلقائي."
 }
