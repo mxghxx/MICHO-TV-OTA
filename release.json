@@ -2,10 +2,10 @@
     "packageName": "com.micho.tv",
     "channel": "stable",
     "available": true,
-    "versionCode": 9,
-    "versionName": "1.4 REBIRTH",
-    "size": 13909250,
-    "sha256": "25b4b2b3d559fac6e60d2bf0c1ed096019bd855e82937c0750b098cbd0ed795c",
-    "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v1.4-b9/MICHO-TV-1.4-REBIRTH-B9-SIGNED.apk",
-    "notes": "MICHO TV 1.4 REBIRTH - Build 9. حيّاكم: وضع الضيوف مع باركود الواي فاي، عينك: واجهة كبيرة وواضحة لكبار السن، قرّبها: زر ٩ يكبّر الخط دقيقة، تنبيه الأذان مع خفض الصوت. يحفظ إعداداتك. لا تثبيت تلقائي."
+    "versionCode": 10,
+    "versionName": "1.5 REBIRTH",
+    "size": 16600485,
+    "sha256": "b3f698e92c2154aa629e5c288e5e7ceae1fcf6418c1d916b8bb65e042f0facc4",
+    "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v1.5-b10/MICHO-TV-1.5-REBIRTH-B10-SIGNED.apk",
+    "notes": "MICHO TV 1.5 REBIRTH - Build 10. أصوات الأذان: مكة (علي الملا) والمدينة (عصام بخاري)، الأذان كامل أو أول تكبيرتين، شيخ واحد لكل الصلوات أو صوت لكل صلاة. يحفظ إعداداتك. لا تثبيت تلقائي."
 }
