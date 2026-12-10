@@ -1,0 +1,41 @@
+name: stable-apk
+# Adds a fixed-name copy (MICHO-TV.apk) to the latest release so one link always gives the newest version:
+# https://github.com/mxghxx/MICHO-TV-OTA/releases/latest/download/MICHO-TV.apk
+on:
+  release:
+    types: [published]
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: stable-apk
+jobs:
+  stable:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Copy latest APK as MICHO-TV.apk
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag=$(gh api repos/${{ github.repository }}/releases/latest --jq .tag_name)
+          assets=$(gh api repos/${{ github.repository }}/releases/latest --jq '[.assets[].name]')
+          src=$(echo "$assets" | jq -r '[.[] | select(endswith(".apk") and . != "MICHO-TV.apk")][0] // empty')
+          [ -n "$src" ] || { echo "no source APK in $tag"; exit 0; }
+          gh release download "$tag" -p "$src" -D in
+          sum=$(sha256sum "in/$src" | cut -d' ' -f1)
+          # verify against release.json when it describes this file
+          if grep -q "$src" release.json; then
+            want=$(jq -r .sha256 release.json)
+            [ "$sum" = "$want" ] || { echo "sha256 mismatch: $sum != $want"; exit 1; }
+          fi
+          if echo "$assets" | jq -e 'index("MICHO-TV.apk")' >/dev/null; then
+            gh release download "$tag" -p MICHO-TV.apk -D cur
+            [ "$(sha256sum cur/MICHO-TV.apk | cut -d' ' -f1)" = "$sum" ] && { echo "already current"; exit 0; }
+          fi
+          cp "in/$src" MICHO-TV.apk
+          echo "$sum  MICHO-TV.apk" > MICHO-TV.apk.sha256
+          gh release upload "$tag" MICHO-TV.apk MICHO-TV.apk.sha256 --clobber
+          echo "uploaded MICHO-TV.apk ($sum) to $tag"
