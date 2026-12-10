@@ -1,11 +1,11 @@
 {
-    "packageName": "com.micho.tv",
-    "channel": "stable",
-    "available": true,
-    "versionCode": 11,
-    "versionName": "1.6 REBIRTH",
-    "size": 16616869,
-    "sha256": "0a63b6671ca09b2182b3bbfe2f04b6ef24e20807c28d916461677404541ffa4d",
-    "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v1.6-b11/MICHO-TV-1.6-REBIRTH-B11-SIGNED.apk",
-    "notes": "MICHO TV 1.6 REBIRTH - Build 11. صحة النظام: فحص النت والأذان والمباريات والتحديثات بصفحة وحدة، وضع رمضان: عداد الإفطار والسحور، يوم المباراة: الشاشة بلون فريقك، وإصلاح زر حيّاكم. يحفظ إعداداتك. لا تثبيت تلقائي."
+  "packageName": "com.micho.tv",
+  "channel": "stable",
+  "available": true,
+  "versionCode": 12,
+  "versionName": "1.7 REBIRTH",
+  "size": 22154834,
+  "sha256": "666946dc0ae0f9eb3784465e9984e698951ef041d06395b4dd9e3b8bea5272f9",
+  "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v1.7-b12/MICHO-TV-1.7-REBIRTH-B12-SIGNED.apk",
+  "notes": "MICHO TV 1.7-REBIRTH - Build 12."
 }
