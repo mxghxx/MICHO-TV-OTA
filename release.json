@@ -2,10 +2,10 @@
   "packageName": "com.micho.tv",
   "channel": "stable",
   "available": true,
-  "versionCode": 12,
-  "versionName": "1.7 REBIRTH",
-  "size": 22154834,
-  "sha256": "666946dc0ae0f9eb3784465e9984e698951ef041d06395b4dd9e3b8bea5272f9",
-  "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v1.7-b12/MICHO-TV-1.7-REBIRTH-B12-SIGNED.apk",
-  "notes": "MICHO TV 1.7-REBIRTH - Build 12."
+  "versionCode": 13,
+  "versionName": "1.8 REBIRTH",
+  "size": 22269522,
+  "sha256": "fdac74a996a3f3fefe0746f0b51e5d5f577c7453961642261a7b8c77bbe3bea4",
+  "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v1.8-b13/MICHO-TV-1.8-REBIRTH-B13-SIGNED.apk",
+  "notes": "MICHO TV 1.8-REBIRTH - Build 13."
 }
