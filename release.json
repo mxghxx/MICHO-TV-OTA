@@ -2,10 +2,10 @@
   "packageName": "com.micho.tv",
   "channel": "stable",
   "available": true,
-  "versionCode": 17,
-  "versionName": "2.1.0",
-  "size": 22449746,
-  "sha256": "bdaf64600d50dae9bb08ebce94d8ae8dd97bbfa82f94a8a5500c4c5e0df263e4",
-  "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v2.1.0-b17/MICHO-TV-2.1.0-B17-SIGNED.apk",
-  "notes": "MICHO TV 2.1.0 - Build 17."
+  "versionCode": 18,
+  "versionName": "2.1.1",
+  "size": 24299734,
+  "sha256": "8c4d20c0e9457ee33c70745c346a06e8235fee292c8ad976587f5573b462619d",
+  "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v2.1.1-b18/MICHO-TV-2.1.1-B18-SIGNED.apk",
+  "notes": "MICHO TV 2.1.1 - Build 18."
 }
