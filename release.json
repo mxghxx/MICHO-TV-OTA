@@ -2,10 +2,10 @@
   "packageName": "com.micho.tv",
   "channel": "stable",
   "available": true,
-  "versionCode": 16,
-  "versionName": "2.0.0",
-  "size": 22400594,
-  "sha256": "ee7a3bac13d9c5291ede52a9485c9fa0859d376fef54d67fb417338364e6f070",
-  "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v2.0.0-b16/MICHO-TV-2.0.0-B16-SIGNED.apk",
-  "notes": "ميشو تي في 2.0: ليلتنا جاهزة، رفّ الضيوف، ضبطة الشاشة، تنظيم التطبيقات، وحفظ تقدّم المقاطع المحلية. بعض الوظائف تعتمد على الجهاز أو المصدر أو استحقاق المتجر."
+  "versionCode": 17,
+  "versionName": "2.1.0",
+  "size": 22449746,
+  "sha256": "bdaf64600d50dae9bb08ebce94d8ae8dd97bbfa82f94a8a5500c4c5e0df263e4",
+  "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v2.1.0-b17/MICHO-TV-2.1.0-B17-SIGNED.apk",
+  "notes": "MICHO TV 2.1.0 - Build 17."
 }
