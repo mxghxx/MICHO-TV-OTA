@@ -1,11 +1,11 @@
 {
-  "packageName": "com.micho.tv",
-  "channel": "stable",
-  "available": true,
-  "versionCode": 21,
-  "versionName": "3.0.0",
-  "size": 26894798,
-  "sha256": "5451975a4f60d274ded3c6c472499c303d00c826f5359a4fb20624b178badb83",
-  "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v3.0.0-b21/MICHO-TV-3.0.0-B21-SIGNED.apk",
-  "notes": "MICHO TV 3.0.0 - Build 21: واجهة جديدة بالكامل."
+    "packageName":  "com.micho.tv",
+    "channel":  "stable",
+    "available":  true,
+    "versionCode":  22,
+    "versionName":  "3.1.0",
+    "size":  27022447,
+    "sha256":  "57a205330df1614953dfcaddb96f44f7af3b3250644a89a2c5aef735b1f2dcc7",
+    "apkUrl":  "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v3.1.0-b22/MICHO-TV-3.1.0-B22-SIGNED.apk",
+    "notes":  "MICHO OS 2: رئيسية جديدة + إعدادات وخدمات مرتبة"
 }
