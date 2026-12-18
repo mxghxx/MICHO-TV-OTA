@@ -2,10 +2,10 @@
   "packageName": "com.micho.tv",
   "channel": "stable",
   "available": true,
-  "versionCode": 23,
-  "versionName": "3.1.1",
-  "size": 27038831,
-  "sha256": "58ebfe7b70323ca2784691f1a3b8ce326c79612b73dab3d885f9fa0896020f6e",
-  "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v3.1.1-b23/MICHO-TV-3.1.1-B23-SIGNED.apk",
-  "notes": "مفضلة مستقلة لكل مستخدم، وإعدادات وخدمات مرتبة بخيارات تظهر عند الضغط بالريموت."
+  "versionCode": 24,
+  "versionName": "3.1.2",
+  "size": 27055215,
+  "sha256": "43821e48013b7719c2ad6aacd93160e067db93d0b5fa5aefc7332abefcfe1f27",
+  "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v3.1.2-b24/MICHO-TV-3.1.2-B24-SIGNED.apk",
+  "notes": "طبختنا فيها ١٢ وصفة، مع المقادير وخطوات بمؤقت ومقطع لكل وصفة."
 }
