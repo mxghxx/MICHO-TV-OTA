@@ -2,10 +2,10 @@
   "packageName": "com.micho.tv",
   "channel": "stable",
   "available": true,
-  "versionCode": 25,
-  "versionName": "3.1.3",
+  "versionCode": 26,
+  "versionName": "3.1.4",
   "size": 27075778,
-  "sha256": "326f80f00377d6376917fad1ae5436c9652eef6a67ce34cf690d09577b075ccf",
-  "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v3.1.3-b25/MICHO-TV-3.1.3-B25-SIGNED.apk",
-  "notes": "طبختنا فيها ٢٢ وصفة مع مقطع لكل وصفة. الوصفات الجديدة توصل من الموقع بدون تحديث التطبيق مرة ثانية."
+  "sha256": "94b7bafbf0d2564837fe057d159dab3ad865fda71f11814d6e952efbaaed521d",
+  "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v3.1.4-b26/MICHO-TV-3.1.4-B26-SIGNED.apk",
+  "notes": "«وش الجديد»، وتسميات أصوات الأجواء، واقتراحات روقان تتحدّث من الموقع. طبختنا تستمر بتحديث الوصفات من الموقع بدون تغيير الاشتراكات."
 }
