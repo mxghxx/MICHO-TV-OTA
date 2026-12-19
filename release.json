@@ -2,10 +2,10 @@
   "packageName": "com.micho.tv",
   "channel": "stable",
   "available": true,
-  "versionCode": 26,
-  "versionName": "3.1.4",
+  "versionCode": 27,
+  "versionName": "3.1.5",
   "size": 27075778,
-  "sha256": "94b7bafbf0d2564837fe057d159dab3ad865fda71f11814d6e952efbaaed521d",
-  "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v3.1.4-b26/MICHO-TV-3.1.4-B26-SIGNED.apk",
-  "notes": "«وش الجديد»، وتسميات أصوات الأجواء، واقتراحات روقان تتحدّث من الموقع. طبختنا تستمر بتحديث الوصفات من الموقع بدون تغيير الاشتراكات."
+  "sha256": "507915b21384a5517925758865f3448a96e458f6e74c1264a3cd80daab1f5985",
+  "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v3.1.5-b27/MICHO-TV-3.1.5-B27-SIGNED.apk",
+  "notes": "إضافة خانة رمز التفعيل لطلبات متجر ميشو. محتوى طبختنا يستمر بالتحديث من الموقع."
 }
