@@ -2,10 +2,10 @@
   "packageName": "com.micho.tv",
   "channel": "stable",
   "available": true,
-  "versionCode": 27,
-  "versionName": "3.1.5",
-  "size": 27075778,
-  "sha256": "507915b21384a5517925758865f3448a96e458f6e74c1264a3cd80daab1f5985",
-  "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v3.1.5-b27/MICHO-TV-3.1.5-B27-SIGNED.apk",
-  "notes": "إضافة خانة رمز التفعيل لطلبات متجر ميشو. محتوى طبختنا يستمر بالتحديث من الموقع."
+  "versionCode": 28,
+  "versionName": "3.1.6",
+  "size": 27108546,
+  "sha256": "f9258850fe1de97755cd1685cde557dca6fc666f12dc4798b806699dcdec37ad",
+  "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v3.1.6-b28/MICHO-TV-3.1.6-B28-SIGNED.apk",
+  "notes": "ترتيب الخدمات ودعم تحديث المحتوى المتوافق داخل التطبيق."
 }
