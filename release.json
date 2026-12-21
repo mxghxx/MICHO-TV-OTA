@@ -2,10 +2,10 @@
   "packageName": "com.micho.tv",
   "channel": "stable",
   "available": true,
-  "versionCode": 29,
-  "versionName": "3.2.0",
+  "versionCode": 30,
+  "versionName": "3.2.1",
   "size": 27305154,
-  "sha256": "0e0fb29cc5b195201918def8f642589dedf3bd1caf1e8610da095f699979a74c",
-  "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v3.2.0-b29/MICHO-TV-3.2.0-B29-SIGNED.apk",
-  "notes": "تحكم كامل من لوحة المالك، وضع روقان الجديد، مركز الكورة وشجرة البطولة، ونسخة خاصة من الثيم."
+  "sha256": "3adff96f86eb55836e9aaf69cad714db41da28ea619dce6719b7c2d043c55047",
+  "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v3.2.1-b30/MICHO-TV-3.2.1-B30-SIGNED.apk",
+  "notes": "إصلاح ثيمات الرئيسية (ميشو OS 3 و4 و5)، وترتيب الإعدادات بدون تكرار."
 }
