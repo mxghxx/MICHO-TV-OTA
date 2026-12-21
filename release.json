@@ -2,10 +2,10 @@
   "packageName": "com.micho.tv",
   "channel": "stable",
   "available": true,
-  "versionCode": 28,
-  "versionName": "3.1.6",
-  "size": 27108546,
-  "sha256": "f9258850fe1de97755cd1685cde557dca6fc666f12dc4798b806699dcdec37ad",
-  "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v3.1.6-b28/MICHO-TV-3.1.6-B28-SIGNED.apk",
-  "notes": "ترتيب الخدمات ودعم تحديث المحتوى المتوافق داخل التطبيق."
+  "versionCode": 29,
+  "versionName": "3.2.0",
+  "size": 27305154,
+  "sha256": "0e0fb29cc5b195201918def8f642589dedf3bd1caf1e8610da095f699979a74c",
+  "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v3.2.0-b29/MICHO-TV-3.2.0-B29-SIGNED.apk",
+  "notes": "تحكم كامل من لوحة المالك، وضع روقان الجديد، مركز الكورة وشجرة البطولة، ونسخة خاصة من الثيم."
 }
