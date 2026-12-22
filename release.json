@@ -2,10 +2,10 @@
   "packageName": "com.micho.tv",
   "channel": "stable",
   "available": true,
-  "versionCode": 30,
-  "versionName": "3.2.1",
-  "size": 27305154,
-  "sha256": "3adff96f86eb55836e9aaf69cad714db41da28ea619dce6719b7c2d043c55047",
-  "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v3.2.1-b30/MICHO-TV-3.2.1-B30-SIGNED.apk",
-  "notes": "إصلاح ثيمات الرئيسية (ميشو OS 3 و4 و5)، وترتيب الإعدادات بدون تكرار."
+  "versionCode": 31,
+  "versionName": "3.3.0",
+  "size": 28083453,
+  "sha256": "a7fd7319b308b4b00dfcf98ef9d7abf9e5e68ce4af76ecd88c1847127b54a832",
+  "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v3.3.0-b31/MICHO-TV-3.3.0-B31-SIGNED.apk",
+  "notes": "ثمان ثيمات جديدة من ميشو OS 6 إلى 13، والتطبيق كله بالعربي أو الإنجليزي، واثنا عشر خدمة للبيت: صباح البيت، ليل البيت، جهّزها للماتش، مقاضي البيت، أذكار الوقت وغيرها، وإرسال بلاغ، وإعدادات أوضح."
 }
