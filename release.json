@@ -2,10 +2,10 @@
   "packageName": "com.micho.tv",
   "channel": "stable",
   "available": true,
-  "versionCode": 33,
-  "versionName": "3.3.2",
-  "size": 28235689,
-  "sha256": "b7b8826aa0d5b98d6a69cde29044d54dcb54f200c17932e6b646640afa08f0a7",
-  "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v3.3.2-b33/MICHO-TV-3.3.2-B33-SIGNED.apk",
-  "notes": "تشوف صورة الثيم قبل ما تختاره، والمواقيت تفتح بضغطة، وترتيب الرئيسية لكل الثيمات، وتواريخ رمضان والعيدين بالأزرار، ورسائل ميشو على الرئيسية، وإعدادات أرتب وأوضح."
+  "versionCode": 34,
+  "versionName": "3.3.3",
+  "size": 28010465,
+  "sha256": "5242de02678d66c3c8765eacbdb9bbaa54ee1c9a415a597d4873e365918db53f",
+  "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v3.3.3-b34/MICHO-TV-3.3.3-B34-SIGNED.apk",
+  "notes": "كل مدن المملكة بمواقيتها، ومؤذنين أكثر مع تنبيه السحور والإفطار، والقرآن الكريم بصوت خمسة وعشرين شيخ، و«فزعة» لما تولع مباراة، و«كلّم ولدي» يوصل على جوالك، وحكايات قبل النوم، وطبختنا بالصور، ومواسم البلوت، والتنبيهات تطلع لك حتى وأنت داخل تطبيق ثاني."
 }
