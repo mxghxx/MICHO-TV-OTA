@@ -2,10 +2,10 @@
   "packageName": "com.micho.tv",
   "channel": "stable",
   "available": true,
-  "versionCode": 36,
-  "versionName": "3.3.5",
-  "size": 28030945,
-  "sha256": "3183b0e8c902841c0fb4c6d224aef746f4b7354cfdbc310e8e40b8fa9030dfef",
-  "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v3.3.5-b36/MICHO-TV-3.3.5-B36-SIGNED.apk",
-  "notes": "لو ما انرسل طلبك من المتجر، يطلع لك السبب قدامك على طول. والكتابة في النوافذ صارت أوضح."
+  "versionCode": 37,
+  "versionName": "3.3.6",
+  "size": 28420065,
+  "sha256": "c0dbe8bbf1a4a6c7652ca92580313a24d0fa0f4ae7e5a09f95b5dc13f25bab28",
+  "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v3.3.6-b37/MICHO-TV-3.3.6-B37-SIGNED.apk",
+  "notes": "قسم جديد اسمه «سكينة» يجمع القرآن والصلاة والأذكار ورمضان. وفي «كم باقي؟» تضيف مناسبتك وتختار تاريخها من أرقام جاهزة. وفي المتجر تشوف متى ينتهي اشتراكك وتلغيه متى ما تبي."
 }
