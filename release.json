@@ -2,10 +2,10 @@
   "packageName": "com.micho.tv",
   "channel": "stable",
   "available": true,
-  "versionCode": 34,
-  "versionName": "3.3.3",
-  "size": 28010465,
-  "sha256": "5242de02678d66c3c8765eacbdb9bbaa54ee1c9a415a597d4873e365918db53f",
-  "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v3.3.3-b34/MICHO-TV-3.3.3-B34-SIGNED.apk",
-  "notes": "كل مدن المملكة بمواقيتها، ومؤذنين أكثر مع تنبيه السحور والإفطار، والقرآن الكريم بصوت خمسة وعشرين شيخ، و«فزعة» لما تولع مباراة، و«كلّم ولدي» يوصل على جوالك، وحكايات قبل النوم، وطبختنا بالصور، ومواسم البلوت، والتنبيهات تطلع لك حتى وأنت داخل تطبيق ثاني."
+  "versionCode": 35,
+  "versionName": "3.3.4",
+  "size": 28026849,
+  "sha256": "8aff12378095467cc15bf2503024145d52336bd8bed08b48b13549c813b8e56e",
+  "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v3.3.4-b35/MICHO-TV-3.3.4-B35-SIGNED.apk",
+  "notes": "المتجر صار يسألك «متأكد؟» قبل ما يرسل طلب الشراء وقبل ما تبدأ التجربة المجانية، فالضغطة بالغلط ما تسوي شي."
 }
