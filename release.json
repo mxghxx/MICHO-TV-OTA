@@ -2,10 +2,10 @@
   "packageName": "com.micho.tv",
   "channel": "stable",
   "available": true,
-  "versionCode": 35,
-  "versionName": "3.3.4",
-  "size": 28026849,
-  "sha256": "8aff12378095467cc15bf2503024145d52336bd8bed08b48b13549c813b8e56e",
-  "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v3.3.4-b35/MICHO-TV-3.3.4-B35-SIGNED.apk",
-  "notes": "المتجر صار يسألك «متأكد؟» قبل ما يرسل طلب الشراء وقبل ما تبدأ التجربة المجانية، فالضغطة بالغلط ما تسوي شي."
+  "versionCode": 36,
+  "versionName": "3.3.5",
+  "size": 28030945,
+  "sha256": "3183b0e8c902841c0fb4c6d224aef746f4b7354cfdbc310e8e40b8fa9030dfef",
+  "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v3.3.5-b36/MICHO-TV-3.3.5-B36-SIGNED.apk",
+  "notes": "لو ما انرسل طلبك من المتجر، يطلع لك السبب قدامك على طول. والكتابة في النوافذ صارت أوضح."
 }
