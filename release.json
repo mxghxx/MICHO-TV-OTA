@@ -1,11 +1,11 @@
 {
-    "packageName":  "com.micho.tv",
-    "channel":  "stable",
-    "available":  true,
-    "versionCode":  38,
-    "versionName":  "3.3.7",
-    "size":  28694896,
-    "sha256":  "bc988047f93a684e2a888e582b2e5f86f88ed9bf8da8998ca617f17fcb30ec6b",
-    "apkUrl":  "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v3.3.7-b38/MICHO-TV-3.3.7-B38-SIGNED.apk",
-    "notes":  "سبع ثيمات جديدة من ميشو OS 14 إلى 20، تختارها من «الخط والشاشة». وخدمات جديدة: «صوتك ينادي»، و«كسبتها» للصغار، و«ديوانيتين»، و«ليلة العمر»، و«ألبوم الحفلة»، و«فيلم الأسبوع»، وقوالب جاهزة لواجهة المحل، و«برو البيت» لتلفزيونات البيت."
+  "packageName": "com.micho.tv",
+  "channel": "stable",
+  "available": true,
+  "versionCode": 39,
+  "versionName": "3.3.8",
+  "size": 29235852,
+  "sha256": "b49a8aef8cf358c379c50fc40c3c9ffd2b61f227b48e4bb7a666f56b84827d92",
+  "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v3.3.8-b39/MICHO-TV-3.3.8-B39-SIGNED.apk",
+  "notes": "ثيمين جدد: ميشو OS 21 تطبيقاتك راكبة على موجة حرير، وميشو OS 22 (برو) تطبيقاتك واقفة على ماء أسود. تختارهم من «الخط والشاشة». و«ثبّت ميشو» في الإعدادات ← الجهاز: خطوتين تخلي زر البيت يفتح ميشو."
 }
