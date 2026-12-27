@@ -2,10 +2,10 @@
   "packageName": "com.micho.tv",
   "channel": "stable",
   "available": true,
-  "versionCode": 39,
-  "versionName": "3.3.8",
-  "size": 29235852,
-  "sha256": "b49a8aef8cf358c379c50fc40c3c9ffd2b61f227b48e4bb7a666f56b84827d92",
-  "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v3.3.8-b39/MICHO-TV-3.3.8-B39-SIGNED.apk",
-  "notes": "ثيمين جدد: ميشو OS 21 تطبيقاتك راكبة على موجة حرير، وميشو OS 22 (برو) تطبيقاتك واقفة على ماء أسود. تختارهم من «الخط والشاشة». و«ثبّت ميشو» في الإعدادات ← الجهاز: خطوتين تخلي زر البيت يفتح ميشو."
+  "versionCode": 40,
+  "versionName": "3.3.9",
+  "size": 28879500,
+  "sha256": "71ab5db6409addd6332d3e1ce5ef23b56f3b4e752b217f7e038d1cdb77ca0cbc",
+  "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v3.3.9-b40/MICHO-TV-3.3.9-B40-SIGNED.apk",
+  "notes": "إصلاحات رجوع الصوت بعد الأذان، التذكير ومواقيت رمضان بدون إنترنت، اختيار الملفات، الطلبات المعلّقة، ثبات المدينة وإعدادات لوحة المالك، الألبومات واسترجاع النسخ الاحتياطية القديمة. تحسينات الاستقرار وإصلاحات متعددة للأخطاء."
 }
