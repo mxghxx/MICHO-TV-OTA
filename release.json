@@ -1,11 +1,11 @@
 {
-    "packageName":  "com.micho.tv",
-    "channel":  "stable",
-    "available":  true,
-    "versionCode":  42,
-    "versionName":  "3.3.11",
-    "size":  19641724,
-    "sha256":  "e11f023d2a4f586a1ee577e93bc10db4bd8d2cac43ab8b589026dbaccc79fd7b",
-    "apkUrl":  "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v3.3.11-b42/MICHO-TV-3.3.11-B42-SIGNED.apk",
-    "notes":  "ثيمين جدد: ميشو OS 23 «الروشان» مجاني، وميشو OS 24 «الكسوف» لبرو. حماية أقوى للنسخة الأصلية. تصليح التاريخ والأرقام على بعض التلفزيونات، وتحسينات في الثبات."
+  "packageName": "com.micho.tv",
+  "channel": "stable",
+  "available": true,
+  "versionCode": 43,
+  "versionName": "3.3.12",
+  "size": 19641724,
+  "sha256": "a8d6d99beb0181964ec82c1e5da6cb8f1ec39b61508ea378475e478ae62b3aef",
+  "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v3.3.12-b43/MICHO-TV-3.3.12-B43-SIGNED.apk",
+  "notes": "تحديث بيانات تحويل الراجحي وإضافة باركود الحساب داخل المتجر."
 }
