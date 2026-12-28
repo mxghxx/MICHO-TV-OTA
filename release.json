@@ -1,11 +1,11 @@
 {
-  "packageName": "com.micho.tv",
-  "channel": "stable",
-  "available": true,
-  "versionCode": 41,
-  "versionName": "3.3.10",
-  "size": 29272716,
-  "sha256": "6421ca4f126ec1ca28d7f73942ed8fb088b5d06c68435a44fc1f742db1caacbb",
-  "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v3.3.10-b41/MICHO-TV-3.3.10-B41-SIGNED.apk",
-  "notes": "تصليح ترتيب التطبيقات في الثيمات: التطبيق المكبّر هو اللي ينفتح. ملف الصغار ما يوصل لكل التطبيقات. العدّاد الخاص يختفي بعد يومه. المباريات القديمة والمؤجلة ما تطلع كأنها جاية. حساب التحويل يطلع مع تجديد الاشتراك. الكتابة من الجوال تطلع على الرئيسية. تحسينات في الثبات."
+    "packageName":  "com.micho.tv",
+    "channel":  "stable",
+    "available":  true,
+    "versionCode":  42,
+    "versionName":  "3.3.11",
+    "size":  19641724,
+    "sha256":  "e11f023d2a4f586a1ee577e93bc10db4bd8d2cac43ab8b589026dbaccc79fd7b",
+    "apkUrl":  "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v3.3.11-b42/MICHO-TV-3.3.11-B42-SIGNED.apk",
+    "notes":  "ثيمين جدد: ميشو OS 23 «الروشان» مجاني، وميشو OS 24 «الكسوف» لبرو. حماية أقوى للنسخة الأصلية. تصليح التاريخ والأرقام على بعض التلفزيونات، وتحسينات في الثبات."
 }
