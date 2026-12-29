@@ -2,10 +2,10 @@
     "packageName":  "com.micho.tv",
     "channel":  "stable",
     "available":  true,
-    "versionCode":  44,
-    "versionName":  "3.3.13",
-    "size":  19662204,
-    "sha256":  "57196017e553da1485cf4b6fa9599f40056ec6546318bb4d034a74da7636f319",
-    "apkUrl":  "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v3.3.13-b44/MICHO-TV-3.3.13-B44-SIGNED.apk",
-    "notes":  "حل زر البيت على أندرويد 13 و14: لو ما اشتغل مساعد زر البيت، صفحة «ثبّت ميشو» توريك خطوات الحل من كمبيوتر أو جوال، والأوامر جاهزة مع باركود."
+    "versionCode":  45,
+    "versionName":  "3.3.14",
+    "size":  19707180,
+    "sha256":  "325e40dd04f22f7aa1468c1d45a1e968186d8bca33c03eb1583400ed744fb766",
+    "apkUrl":  "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v3.3.14-b45/MICHO-TV-3.3.14-B45-SIGNED.apk",
+    "notes":  "مباريات اليوم من بطولات المحترفين بس، ونفس المباراة ما تتكرر. وتحسينات في خدمات البيت والثيمات والإعدادات."
 }
