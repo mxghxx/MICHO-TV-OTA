@@ -1,11 +1,11 @@
 {
-  "packageName": "com.micho.tv",
-  "channel": "stable",
-  "available": true,
-  "versionCode": 43,
-  "versionName": "3.3.12",
-  "size": 19641724,
-  "sha256": "a8d6d99beb0181964ec82c1e5da6cb8f1ec39b61508ea378475e478ae62b3aef",
-  "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v3.3.12-b43/MICHO-TV-3.3.12-B43-SIGNED.apk",
-  "notes": "تحديث بيانات تحويل الراجحي وإضافة باركود الحساب داخل المتجر."
+    "packageName":  "com.micho.tv",
+    "channel":  "stable",
+    "available":  true,
+    "versionCode":  44,
+    "versionName":  "3.3.13",
+    "size":  19662204,
+    "sha256":  "57196017e553da1485cf4b6fa9599f40056ec6546318bb4d034a74da7636f319",
+    "apkUrl":  "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v3.3.13-b44/MICHO-TV-3.3.13-B44-SIGNED.apk",
+    "notes":  "حل زر البيت على أندرويد 13 و14: لو ما اشتغل مساعد زر البيت، صفحة «ثبّت ميشو» توريك خطوات الحل من كمبيوتر أو جوال، والأوامر جاهزة مع باركود."
 }
