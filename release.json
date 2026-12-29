@@ -2,10 +2,10 @@
     "packageName":  "com.micho.tv",
     "channel":  "stable",
     "available":  true,
-    "versionCode":  45,
-    "versionName":  "3.3.14",
+    "versionCode":  46,
+    "versionName":  "3.3.15",
     "size":  19707180,
-    "sha256":  "325e40dd04f22f7aa1468c1d45a1e968186d8bca33c03eb1583400ed744fb766",
-    "apkUrl":  "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v3.3.14-b45/MICHO-TV-3.3.14-B45-SIGNED.apk",
-    "notes":  "مباريات اليوم من بطولات المحترفين بس، ونفس المباراة ما تتكرر. وتحسينات في خدمات البيت والثيمات والإعدادات."
+    "sha256":  "efd32afd9e55b9828104908507129e5c82d78a7f11623f5ddeaf71ef47b6cd19",
+    "apkUrl":  "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v3.3.15-b46/MICHO-TV-3.3.15-B46-SIGNED.apk",
+    "notes":  "أسماء الأندية صارت بالعربي، ومباريات اليوم تطلع في الرئيسية. وكل ثيم من ميشو يجيك بترتيبه، وساعة ثيم «رمل» صارت أوضح."
 }
