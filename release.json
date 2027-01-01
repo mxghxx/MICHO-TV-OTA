@@ -1,11 +1,11 @@
 {
-    "packageName":  "com.micho.tv",
-    "channel":  "stable",
-    "available":  true,
-    "versionCode":  47,
-    "versionName":  "3.3.16",
-    "size":  18683786,
-    "sha256":  "95a9e87161dc277110cbf10409202c29bc3cd570d3a9edc2bf9236a23026483b",
-    "apkUrl":  "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v3.3.16-b47/MICHO-TV-3.3.16-B47-SIGNED.apk",
-    "notes":  "«جاي بالطريق» يقول لك كم باقي ويوصل اللي بالسيارة، و«طمّنّي على الوالدين»، و«مساعدة عن بعد»، و«بين الشوطين»، و«الليلة عليك»، و«تفرّجنا سوا». وثيمين جدد: ميشو OS 25 و26."
+    "packageName": "com.micho.tv",
+    "channel": "stable",
+    "available": true,
+    "versionCode": 48,
+    "versionName": "3.3.17",
+    "size": 20493227,
+    "sha256": "be1127a800bc1ac2b78adea9895d4262b06658b1e093ba69c735a3b3f9c3c3cc",
+    "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v3.3.17-b48/MICHO-TV-3.3.17-B48-SIGNED.apk",
+    "notes": "أربعة مشغلات متحركة في «عزفك» تتفاعل مع نغمات الأغنية، وطقم أيقونات بثلاث لمسات."
 }
