@@ -1,11 +1,11 @@
 {
-    "packageName": "com.micho.tv",
-    "channel": "stable",
-    "available": true,
-    "versionCode": 48,
-    "versionName": "3.3.17",
-    "size": 20493227,
-    "sha256": "be1127a800bc1ac2b78adea9895d4262b06658b1e093ba69c735a3b3f9c3c3cc",
-    "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v3.3.17-b48/MICHO-TV-3.3.17-B48-SIGNED.apk",
-    "notes": "أربعة مشغلات متحركة في «عزفك» تتفاعل مع نغمات الأغنية، وطقم أيقونات بثلاث لمسات."
+  "packageName": "com.micho.tv",
+  "channel": "stable",
+  "available": true,
+  "versionCode": 49,
+  "versionName": "3.3.18",
+  "size": 20493219,
+  "sha256": "dc151d022992b90eaf2f7141e21c0934a534692cc70c21e672c9016a779a58b4",
+  "apkUrl": "https://github.com/mxghxx/MICHO-TV-OTA/releases/download/v3.3.18-b49/MICHO-TV-3.3.18-B49-SIGNED.apk",
+  "notes": "تحديث أسماء الثيمات بالعربي والإنجليزي من اللوحة مع الحفاظ على التصاميم والإعدادات الحالية."
 }
